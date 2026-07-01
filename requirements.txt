@@ -1,0 +1,10 @@
+# Pinned for reproducibility. Requires Python 3.11 or 3.12.
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.4
+plotly==5.22.0
+# notebook + interactive map
+jupyterlab==4.2.1
+# dev hygiene
+black==24.4.2
+ruff==0.4.4
